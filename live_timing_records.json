@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T23:59:35.824Z",
+  "updatedAt": "2026-12-18T04:15:15.107Z",
   "default": "spa|2022",
   "tracks": {
     "rt_fuji_speedway|layout_gp": {
@@ -14,23 +14,23 @@
         "driver": "Diego Pereira",
         "car": "rss_formula_2010",
         "guid": "76561199548642271",
-        "at": "2026-12-17T23:59:34.528Z"
+        "at": "2026-12-18T04:15:13.376Z"
       },
       "topSpeed": {
         "kmh": 316.7,
         "driver": "IWantMozaR5",
         "car": "rss_formula_2010",
         "guid": "76561199381231982",
-        "at": "2026-12-17T23:59:34.650Z"
+        "at": "2026-12-18T04:15:13.534Z"
       },
       "laps": {
         "count": 43,
         "driver": "IWantMozaR5",
         "car": "rss_formula_2010",
         "guid": "76561199381231982",
-        "at": "2026-12-17T23:59:34.650Z"
+        "at": "2026-12-18T04:15:13.534Z"
       },
-      "lastSeen": "2026-12-17T23:59:34.650Z"
+      "lastSeen": "2026-12-18T04:15:13.534Z"
     },
     "ks_silverstone|gp_48pits": {
       "key": "ks_silverstone|gp_48pits",
@@ -43,7 +43,7 @@
         "driver": "IvanR",
         "car": "rss_formula_rss_3_v6_2026",
         "guid": "76561198821953505",
-        "at": "2026-12-17T23:59:35.119Z"
+        "at": "2026-12-18T04:15:14.165Z"
       },
       "topSpeed": null,
       "laps": {
@@ -51,9 +51,9 @@
         "driver": "Admin",
         "car": "rss_formula_rss_3_v6_2026",
         "guid": "76561199525925061",
-        "at": "2026-12-17T23:59:35.119Z"
+        "at": "2026-12-18T04:15:14.165Z"
       },
-      "lastSeen": "2026-12-17T23:59:35.119Z"
+      "lastSeen": "2026-12-18T04:15:14.165Z"
     },
     "fujispeedway_2017|": {
       "key": "fujispeedway_2017|",
@@ -66,7 +66,7 @@
         "driver": "Sebinho",
         "car": "rss_formula_2010",
         "guid": "76561199578739987",
-        "at": "2026-12-17T23:59:35.232Z"
+        "at": "2026-12-18T04:15:14.320Z"
       },
       "topSpeed": null,
       "laps": {
@@ -74,9 +74,9 @@
         "driver": "Sebinho",
         "car": "rss_formula_2010",
         "guid": "76561199578739987",
-        "at": "2026-12-17T23:59:35.232Z"
+        "at": "2026-12-18T04:15:14.320Z"
       },
-      "lastSeen": "2026-12-17T23:59:35.232Z"
+      "lastSeen": "2026-12-18T04:15:14.320Z"
     },
     "spa|2022": {
       "key": "spa|2022",
@@ -89,7 +89,7 @@
         "driver": "suforr",
         "car": "rss_formula_2010",
         "guid": "76561199148380051",
-        "at": "2026-12-17T23:59:35.589Z"
+        "at": "2026-12-18T04:15:14.793Z"
       },
       "topSpeed": null,
       "laps": {
@@ -97,9 +97,9 @@
         "driver": "IWantMozaR5",
         "car": "rss_formula_2010",
         "guid": "76561199381231982",
-        "at": "2026-12-17T23:59:35.589Z"
+        "at": "2026-12-18T04:15:14.793Z"
       },
-      "lastSeen": "2026-12-17T23:59:35.823Z"
+      "lastSeen": "2026-12-18T04:15:15.106Z"
     },
     "cota_2022|gt": {
       "key": "cota_2022|gt",
@@ -112,23 +112,23 @@
         "driver": "ACRR|Alex Munti",
         "car": "rss_formula_2010",
         "guid": "76561199190364639",
-        "at": "2026-12-17T23:59:33.942Z"
+        "at": "2026-12-18T04:15:12.439Z"
       },
       "topSpeed": {
         "kmh": 315.4,
         "driver": "ACRR|Alex Munti",
         "car": "rss_formula_2010",
         "guid": "76561199190364639",
-        "at": "2026-12-17T23:59:33.942Z"
+        "at": "2026-12-18T04:15:12.439Z"
       },
       "laps": {
         "count": 32,
         "driver": "IWantMozaR5",
         "car": "rss_formula_2010",
         "guid": "76561199381231982",
-        "at": "2026-12-17T23:59:33.942Z"
+        "at": "2026-12-18T04:15:12.439Z"
       },
-      "lastSeen": "2026-12-17T23:59:33.942Z"
+      "lastSeen": "2026-12-18T04:15:12.439Z"
     },
     "vhe_interlagos|gp": {
       "key": "vhe_interlagos|gp",
@@ -141,23 +141,23 @@
         "driver": "suforr",
         "car": "rss_formula_2010",
         "guid": "76561199148380051",
-        "at": "2026-12-17T23:59:33.706Z"
+        "at": "2026-12-18T04:15:12.125Z"
       },
       "topSpeed": {
         "kmh": 309.3,
         "driver": "ACRR||Theagus60",
         "car": "rss_formula_2010",
         "guid": "76561199793961424",
-        "at": "2026-12-17T23:59:33.583Z"
+        "at": "2026-12-18T04:15:11.967Z"
       },
       "laps": {
         "count": 35,
         "driver": "suforr",
         "car": "rss_formula_2010",
         "guid": "76561199148380051",
-        "at": "2026-12-17T23:59:33.706Z"
+        "at": "2026-12-18T04:15:12.125Z"
       },
-      "lastSeen": "2026-12-17T23:59:33.706Z"
+      "lastSeen": "2026-12-18T04:15:12.125Z"
     }
   }
 }
